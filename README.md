@@ -75,6 +75,7 @@ A Streamlit interface provides an interactive way to run predictions and update 
 * streamlit\_app\_oilers\_predictor.py -> Streamlit interface code
 * update.py -> Function to update data on SQL to the latest Oilers game
 * predict.py -> Scikit-Learn machine learning model that predicts game outcome based on user inputs
+* evaluation.py -> Hyperparameter tuning and Cross Validation Score for model evaluation
 * static/ -> images used in Streamlit UI
 
 **screenshots\_and\_videos/** -> screenshots and videos of Streamlit UI
