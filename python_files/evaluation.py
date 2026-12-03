@@ -84,6 +84,7 @@ rfc = RandomForestClassifier(
 #Pipeline Final
 from sklearn.pipeline import make_pipeline
 pipeline_final = make_pipeline(col_transformer, rfc)
+pipeline_final.fit(X_train, y_train)
 
 #Hyperparameter Tuning
 param_grid = {
@@ -102,3 +103,6 @@ random_grid_search.fit(X_train, y_train)
 print(random_grid_search.best_params_)
 print(random_grid_search.best_score_)
 
+from sklearn.metrics import classification_report
+y_pred = pipeline_final.predict(X_test)
+print(classification_report(y_test, y_pred))
